@@ -1,0 +1,8 @@
+{
+  "name": "Cầu Truyền Hình UDP",
+  "description": "Hệ thống cầu truyền hình thời gian thực hỗ trợ nhiều điểm cầu, đo lường chất lượng đường truyền WebRTC.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
